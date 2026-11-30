@@ -83,16 +83,3 @@ Thumbs.db
 # Python
 *.pyc
 __pycache__/
-
-# ATeam: the method's data stays on the machine that runs the team, as the team's
-# own definitions do. .ateam/ holds the lead memory, the recovery reports, the
-# journal lock and the ownership log; docs/ateam/ holds the design, the state
-# documents and the journal.
-.ateam/
-docs/ateam/
-
-# Tools — keep Claude Code dev artifacts out of the repo
-.claude/
-.claude
-CLAUDE.md
-claude.md
